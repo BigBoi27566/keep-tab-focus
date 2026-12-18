@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Keep Tab Focus",
+  "version": "1.0",
+  "description": "Prevents websites from detecting tab switches or window blur.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}
